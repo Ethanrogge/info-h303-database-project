@@ -41,3 +41,9 @@ Toutes les requêtes demandée se trouvent dans le dossier `./scriptDB/`
 
 
 Voici le lien du repo [git](https://github.com/JustRayCB/bdd_projet1) :
+
+## Team
+
+ULB INFO-H-303 (Databases) team project: JustRayCB, Hugo Callens and Ethan Rogge.
+
+Original repository: `JustRayCB/bdd_projet1`. This copy keeps the full commit history.
